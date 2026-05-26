@@ -1,0 +1,29 @@
+{
+  "name": "morningai3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo-google-fonts/oxygen": "^0.4.1",
+    "@expo/metro-runtime": "~56.0.12",
+    "expo": "^56.0.4",
+    "expo-asset": "~56.0.14",
+    "expo-av": "~14.0.7",
+    "expo-camera": "~56.0.7",
+    "expo-face-detector": "~12.7.1",
+    "expo-haptics": "~56.0.3",
+    "expo-notifications": "~56.0.13",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-web": "^0.21.2"
+  },
+  "private": true
+}
